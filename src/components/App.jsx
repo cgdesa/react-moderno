@@ -1,10 +1,30 @@
+import Button from "./Button.jsx";
+import Count from "./Count.jsx";
+import { useState } from "react";
 
-function App() {
+export default function App() {
+
+ const [value, setValue] = useState(0);
+
   return (
     <>
-      <h1>Olá React</h1>
+      <Count value= {value} />
+      <Button 
+      text='Decrement' 
+      change={setValue}
+      value={value}/>
+
+
+      <Button 
+      text='Reset' 
+      change={setValue}
+      value={value}/>
+
+
+      <Button 
+      text='Increment'
+      change={setValue}
+      value={value}/>
     </>
   );
 }
-
-export default App;
